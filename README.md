@@ -1,4 +1,4 @@
-MailMind – AI Agent that manages your inbox intelligently.
+AI Agent that manages your inbox intelligently.
 ===========================================================
 
 Overview
