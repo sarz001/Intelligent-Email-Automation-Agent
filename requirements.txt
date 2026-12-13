@@ -1,0 +1,16 @@
+langgraph>=0.2
+typing_extensions
+python-dateutil
+html2text
+google-api-python-client>=2.100
+google-auth>=2.20
+google-auth-oauthlib>=1.0
+torch
+transformers>=4.40
+peft
+bitsandbytes
+accelerate
+sentencepiece
+# training: datasets trl
+# evaluation: scikit-learn sentence-transformers
+# tests: pytest

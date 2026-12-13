@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mailagent"
+version = "2.0.0"
+description = "Local email agent: fine-tuned Phi-3-mini (QLoRA) + LangGraph for Gmail and Google Calendar"
+requires-python = ">=3.10"
+dependencies = [
+  "langgraph>=0.2",
+  "typing_extensions",
+  "python-dateutil",
+  "html2text",
+  "google-api-python-client>=2.100",
+  "google-auth>=2.20",
+  "google-auth-oauthlib>=1.0",
+]
+
+[project.optional-dependencies]
+model = ["torch", "transformers>=4.40", "peft", "bitsandbytes", "accelerate", "sentencepiece"]
+train = ["torch", "transformers>=4.40", "peft", "bitsandbytes", "accelerate", "sentencepiece", "datasets", "trl"]
+eval = ["scikit-learn", "sentence-transformers"]
+dev = ["pytest>=7"]
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]

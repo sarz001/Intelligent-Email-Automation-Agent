@@ -1,0 +1,15 @@
+__pycache__/
+*.pyc
+.venv/
+*.egg-info/
+.pytest_cache/
+
+# Secrets: never commit
+credentials.json
+token.json
+.env
+
+# Local state and model files
+*.db
+phi3-mini-deadline-extractor-adapters/
+results/
